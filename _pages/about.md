@@ -30,7 +30,7 @@ My research interests focus on Parameter-Efficient Fine-Tuning, Federated Fine-T
 - [Dec. 2025] Completed AMD training on *Accelerating Your Application with AMD GPUs*.
 - [Mar. 2025] Attended the [Flower AI Summit 2025](https://flower.ai/events/flower-ai-summit-2025/) in London, UK.
 - [Dec. 2024] Completed NVIDIA training on *Efficient Large Language Model (LLM) Customization*.
-- [Oct. 2024] Awarded the **additional doctoral funding support**.
+- [Oct. 2024] Awarded the **The Limetree Capital PhD Scholarship Fund**.
 - [Oct. 2023] Started PhD at the University of Exeter.
 
 ---
