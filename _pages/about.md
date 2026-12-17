@@ -19,6 +19,7 @@ My research interests focus on Parameter-Efficient Fine-Tuning, Federated Fine-T
 
 
 ## News
+- [Dec. 2026] Our paper [raFLoRA](https://openreview.net/forum?id=ZzyYLZ432M) was accepted to **ICLR 2027**.
 - [Oct. 2026] Honored to be recognized as a **Top Reviewer** for **NeurIPS 2026**.
 - [May. 2026] Honored to be recognized as a **Gold Reviewer** for **ICML 2026**.
 - [Apr. 2026] Attended **ICLR 2026** in Rio de Janeiro, Brazil, where I presented our work **PSOFT** as a [poster](https://iclr.cc/virtual/2026/poster/10010597) and enjoyed many inspiring discussions with researchers.
@@ -36,6 +37,10 @@ My research interests focus on Parameter-Efficient Fine-Tuning, Federated Fine-T
 ---
 
 ## Selected Publications
+- ### [ICLR'27] Preventing Rank Collapse in Federated Low-Rank Adaptation with Client Heterogeneity [[Paper]](https://openreview.net/forum?id=ZzyYLZ432M) 
+  **Fei Wu**, Jia Hu, Geyong Min, Shiqiang Wang  
+  _The Fifteenth International Conference on Learning Representations (ICLR 2027)_, Apr 2027. 
+
 - ### [ICLR'26] Efficient Orthogonal Fine-Tuning with Principal Subspace Adaptation [[Paper]](https://openreview.net/forum?id=FSHrinMArK) [[Code]](https://github.com/fei407/PSOFT) 
   **Fei Wu**, Jia Hu, Geyong Min, Shiqiang Wang  
   _The Fourteenth International Conference on Learning Representations (ICLR 2026)_, Apr 2026. 
