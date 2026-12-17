@@ -84,6 +84,7 @@ at Department of Computer Science, University of Exeter (Aug. - Sept. 2024), und
 ---
 
 ## Trainings and Workshops
+- NVIDIA Training - Deploying and Optimizing AI Inference at Scale (2026)
 - AMD Training - Accelerating Your Application with AMD GPUs (2025)
 - Flower AI Summit 2025 in London, UK (2025)
 - NVIDIA Training - Efficient Large Language Model (LLM) Customization (2024)
